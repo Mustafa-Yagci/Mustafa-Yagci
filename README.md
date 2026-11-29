@@ -14,9 +14,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa_Yağcı-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/-mustafa-yagci)
 [![Email](https://img.shields.io/badge/Email-mrmustafayagci%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mrmustafayagci@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Italy-555555?style=flat-square&logo=google-maps&logoColor=white)](https://maps.google.com)
-[![GitHub Portfolio](https://img.shields.io/badge/Academic_Portfolio-94_Files_%7C_50_MB-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/Mustafa-Yagci/engineering-academic-portfolio)
-[![WiFi Radar](https://img.shields.io/badge/WiFi_Radar-Real--Time_RF_Sensing-00B4D8?style=flat-square&logo=radar&logoColor=white)](https://github.com/Mustafa-Yagci/wifi-sensing-radar)
 [![THz EM](https://img.shields.io/badge/THz_Nanoantennas-RCWA_%26_3D_FDTD-6f42c1?style=flat-square)](https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii)
+[![WiFi Radar](https://img.shields.io/badge/WiFi_Radar-Real--Time_RF_Sensing-00B4D8?style=flat-square&logo=radar&logoColor=white)](https://github.com/Mustafa-Yagci/wifi-sensing-radar)
+[![BioAmp Pro](https://img.shields.io/badge/BioAmp_Pro-KiCad_8_AFE-2e7d32?style=flat-square)](https://github.com/Mustafa-Yagci/unipa-bioamp-pro)
+[![GitHub Portfolio](https://img.shields.io/badge/Academic_Portfolio-94_Files_%7C_50_MB-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/Mustafa-Yagci/engineering-academic-portfolio)
 
 </div>
 
@@ -26,17 +27,17 @@
 
 > *"From Physical Schematics and Electromagnetic Field Solvers to Deterministic Embedded Hardware."*
 
-My engineering background spans **mixed-signal PCB & power electronics**, **digital FPGA/embedded systems**, and **RF sensing & computational electromagnetics**, delivering end-to-end solutions from physical simulation to verified hardware:
+My engineering background spans **RF sensing & computational electromagnetics**, **mixed-signal PCB & power electronics**, and **digital FPGA/embedded systems**, ordered below from my newest work to foundational hardware projects:
 
-1. **Hardware Engineering, Mixed-Signal Silicon & Power Systems:**
-   - **Precision Analog Front-End (AFE) Design:** Low-noise biopotential acquisition stages with CMRR >100 dB, laser-trimmed instrumentation amplifiers, and active Driven Right Leg (DRL) noise suppression.
-   - **High-Power Motor Drives & Power Electronics:** High-voltage, high-current 3-Phase BLDC motor drive inverters (**84V / 40A, TEKNOFEST 2023 3rd & 9th Place**), closed-loop Switch-Mode Power Supplies (**SMPS Buck/Boost**), and state-space analog PI compensators.
-   - **Digital FPGA RTL Design & Automated DAQ:** Synthesizable streaming architectures (**SystemVerilog / Verilog / VHDL on Xilinx Vivado**) with AXI4-Stream bus flow control, paired with automated virtual instrumentation suites (**LabVIEW / 16-bit SAR ADC** dynamic characterization).
-
-2. **RF Sensing, DSP & Computational Electromagnetics:**
+1. **RF Sensing, DSP & Computational Electromagnetics (Current / 2026):**
+   - **THz Plasmonic Nanoantennas & Mask Synthesis:** Currently exploring cross-solver computational electromagnetics combining **`torcwa` RCWA** and **`openEMS` 3D FDTD** with parametric Shapely verification and clean-room **EBL GDSII** mask generation (`gdstk`).
    - **Passive Wi-Fi & CSI RF Sensing:** Exploiting commodity Wi-Fi physical-layer RSSI and 52-subcarrier ESP32 CSI perturbations via Fresnel zone modeling, Dual-Rate EMA baseline calibration, Hampel outlier filtering, and Butterworth SOS bandpass DSP.
-   - **THz Plasmonic Nanoantennas & Mask Synthesis:** Cross-solver computational electromagnetics combining **`torcwa` RCWA** and **`openEMS` 3D FDTD** with parametric Shapely verification and clean-room **EBL GDSII** mask generation (`gdstk`).
    - **Real-Time Embedded & Telemetry Systems:** Deterministic firmware in **C / C++ (STM32, ESP32)** alongside real-time **Python (FastAPI, NumPy, SciPy)** and **React / Three.js** visualization pipelines.
+
+2. **Hardware Engineering, Mixed-Signal Silicon & Power Systems (2023 – 2026):**
+   - **Precision Analog Front-End (AFE) Design:** Low-noise biopotential acquisition stages with CMRR >100 dB, laser-trimmed instrumentation amplifiers, and active Driven Right Leg (DRL) noise suppression.
+   - **Digital FPGA RTL Design & Automated DAQ:** Synthesizable streaming architectures (**SystemVerilog / Verilog / VHDL on Xilinx Vivado**) with AXI4-Stream bus flow control, paired with automated virtual instrumentation suites (**LabVIEW / 16-bit SAR ADC** dynamic characterization).
+   - **High-Power Motor Drives & Power Electronics:** Closed-loop Switch-Mode Power Supplies (**SMPS Buck/Boost**), state-space analog PI compensators, and high-voltage, high-current 3-Phase BLDC motor drive inverters (**84V / 40A, TEKNOFEST 2023 3rd & 9th Place**).
 
 ```
                            ┌───────────────────────────────────────────────┐
@@ -46,73 +47,26 @@ My engineering background spans **mixed-signal PCB & power electronics**, **digi
              ┌─────────────────────────────────────┴─────────────────────────────────────┐
              ▼                                                                           ▼
 ┌─────────────────────────────────────────┐                         ┌─────────────────────────────────────────┐
-│     HARDWARE, SILICON & POWER SYSTEMS   │                         │   RF / DSP & COMPUTATIONAL EM SYSTEMS   │
+│   RF / DSP & COMPUTATIONAL EM SYSTEMS   │                         │     HARDWARE, SILICON & POWER SYSTEMS   │
 ├─────────────────────────────────────────┤                         ├─────────────────────────────────────────┤
-│ • High-Power BLDC Inverters (84V / 40A) │                         │ • Passive Wi-Fi & 52-Subcarrier CSI     │
-│ • Mixed-Signal PCB & Low-Noise AFE      │                         │ • Hampel & Butterworth SOS DSP          │
-│ • Instrumentation Stages (CMRR >100 dB) │                         │ • THz Nanoantenna EM (torcwa RCWA)      │
-│ • FPGA RTL Synthesis (Vivado / AXI4)    │                         │ • 3D FDTD & EBL GDSII (openEMS / gdstk) │
-│ • Switch-Mode Power (Buck/Boost / PSIM) │                         │ • STM32 / ESP32 Firmware (C / C++)        │
-│ • Automated Virtual DAQ & ADC Testing   │                         │ • Real-Time Telemetry & Instrumentation │
+│ • THz Nanoantenna EM (torcwa RCWA)      │                         │ • Mixed-Signal PCB & Low-Noise AFE      │
+│ • 3D FDTD & EBL GDSII (openEMS / gdstk) │                         │ • Instrumentation Stages (CMRR >100 dB) │
+│ • Passive Wi-Fi & 52-Subcarrier CSI     │                         │ • Automated Virtual DAQ & ADC Testing   │
+│ • Hampel & Butterworth SOS DSP          │                         │ • Switch-Mode Power (Buck/Boost / PSIM) │
+│ • STM32 / ESP32 Firmware (C / C++)        │                         │ • FPGA RTL Synthesis (Vivado / AXI4)    │
+│ • Real-Time Telemetry & Instrumentation │                         │ • High-Power BLDC Inverters (84V / 40A) │
 └─────────────────────────────────────────┘                         └─────────────────────────────────────────┘
 ```
 
 ---
 
-## 🌟 Featured Engineering Pillars
+## 🌟 Featured Engineering Pillars *(Newest → Oldest)*
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/tree/main/lisans/Bitirme_Tezi">High-Power BLDC Motor Driver</a></h3>
-      <p><b>🎓 B.Sc. Capstone Graduation Thesis & EV Propulsion Inverter</b></p>
-      <p>Industrial <b>84V / 40A</b> 3-phase sensored BLDC motor controller engineered for EV propulsion:</p>
-      <ul>
-        <li><b>Power Stage & Hardware:</b> 6x IRFB4110 MOSFET bridge ($V_{DS}=100\text{V}, I_D=180\text{A}, R_{DS(on)}=4.5\text{ m}\Omega$), high-current DC bus bar & RC snubber damping.</li>
-        <li><b>Firmware & Commutation:</b> STM32F103 (72 MHz ARM Cortex-M3), 120° Hall sensors with Schmitt trigger filtering, Independent Unipolar PWM, SysTick soft-start ramp.</li>
-        <li><b>🏆 Honors:</b> 🥉 3rd Place Acceleration Challenge & 🏅 9th Place International Efficiency Challenge at TEKNOFEST 2023 with Mavera EV.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/blob/main/lisans/Bitirme_Tezi/BLDC_Motor_Driver_Graduation_Thesis_Report.pdf"><img src="https://img.shields.io/badge/Thesis_Report-56_Pages-blue?style=flat-square&logo=adobeacrobatreader" /></a>
-        <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/blob/main/lisans/Bitirme_Tezi/BLDC_Motor_Driver_Graduation_Project_Presentation.pdf"><img src="https://img.shields.io/badge/Defense_Deck-25_Slides-orange?style=flat-square" /></a>
-        <img src="https://img.shields.io/badge/TEKNOFEST-3rd_&_9th_Place-gold?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧬 <a href="https://github.com/Mustafa-Yagci/unipa-bioamp-pro">unipa-bioamp-pro</a></h3>
-      <p><b>Precision Biomedical Analog Front-End & Solid Ground Shield (KiCad 8)</b></p>
-      <p>Custom biomedical biopotential acquisition board (ECG/EMG/EEG) engineered from first principles:</p>
-      <ul>
-        <li><b>CMRR >100 dB:</b> Precision INA128 instrumentation stage with matched resistor networks.</li>
-        <li><b>Active Noise Suppression:</b> Driven Right Leg (DRL) circuit suppressing 50/60 Hz common-mode mains hum.</li>
-        <li><b>Signal Chain:</b> 4-stage active bandpass & twin-T notch filter with complete Gerbers and assembly BOM.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/KiCad-8.0-blueviolet?style=flat-square" />
-        <img src="https://img.shields.io/badge/CMRR->100_dB-darkgreen?style=flat-square" />
-        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio">engineering-academic-portfolio</a></h3>
-      <p><b>Undergraduate (B.Sc. Graduated) & Master's (M.Sc. Student, Ongoing) Practicum Archive</b></p>
-      <p>Complete historical archive of <b>94 files (~50 MB)</b> across 6 years of laboratory research, industrial automation, and simulation models:</p>
-      <ul>
-        <li><b>UniPa M.Sc. Research (Ongoing):</b> 65p Industrial SMPS PSIM study (Buck/Boost CCM/DCM), 65p Virtual DAQ & 16-bit SAR ADC dynamic testing suite (49 custom LabVIEW VIs).</li>
-        <li><b>ESOGÜ Undergraduate Practicum:</b> Verilog Mealy FSM, MATLAB Root-Locus/PID, Siemens TIA Portal V17 PLC, Thyristor Drives, RIE/SiO₂ microfabrication.</li>
-        <li><b>Open Hardware & Docs:</b> 100% reproducible laboratory reports, PSIM/LTspice circuits, and measurement scripts.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
-        <img src="https://img.shields.io/badge/Files-94_Artifacts-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/M.Sc.-UniPa-8B0000?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii">thz-vfork-em-gdsii</a></h3>
-      <p><b>THz Perforated V-Fork Nanoantennas: Computational EM &amp; GDSII Pipeline</b></p>
+      <p><b>THz Perforated V-Fork Nanoantennas: Computational EM &amp; GDSII Pipeline</b> <i>(Nov 2026)</i></p>
       <p>Cross-solver terahertz plasmonic nanoantenna modeling and EBL mask synthesis developed at UniPa:</p>
       <ul>
         <li><b>Parametric EBL GDSII (<code>gdstk</code>):</b> C-folded 3-hole V-fork cell (<code>P = 44.0 µm</code>, <code>g = 80 nm</code> nanogap, <code>200 nm</code> Au on quartz), <code>68 × 68 = 4,624</code> array over <code>2992 × 2992 µm</code>.</li>
@@ -125,22 +79,69 @@ My engineering background spans **mixed-signal PCB & power electronics**, **digi
         <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" valign="top">
+    <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/Mustafa-Yagci/wifi-sensing-radar">wifi-sensing-radar</a></h3>
-      <p><b>Real-Time Passive Wi-Fi Motion Sensing, Fresnel Perturbation & DSP Radar</b></p>
+      <p><b>Real-Time Passive Wi-Fi Motion Sensing, Fresnel Perturbation &amp; DSP Radar</b> <i>(Oct 2026)</i></p>
       <p>Zero-hardware-modification passive environmental motion detection exploiting commodity Wi-Fi physical layer variations:</p>
       <ul>
         <li><b>RF Perturbation DSP:</b> Dual-Rate EMA adaptive baseline calibration (freezing on motion, tracking thermal drift), sliding-window Hampel outlier filter ($3\times\text{MAD}$), and 4th-order Butterworth SOS bandpass ($0.1\dots 4.0\text{ Hz}$).</li>
         <li><b>Full-Stack Telemetry:</b> Sub-150ms real-time WebSocket stream (<code>/ws</code>) with polling fallback (<code>/api/poll</code>), background 50ms UDP keep-alive pacer, and React 19 / Vite Canvas dynamic radar field.</li>
-        <li><b>Literature & Validation:</b> Grounded in Fresnel zone diffraction theory and MIT/CMU radio-sensing foundations; verified by 50/50 Python pytest and 7/7 frontend suites on GitHub Actions CI.</li>
+        <li><b>Literature &amp; Validation:</b> Grounded in Fresnel zone diffraction theory and MIT/CMU radio-sensing foundations; verified by 50/50 Python pytest and 7/7 frontend suites on GitHub Actions CI.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
         <img src="https://img.shields.io/badge/Stack-Python_FastAPI_/_React_19-blue?style=flat-square" />
         <img src="https://img.shields.io/badge/DSP-Hampel_/_Butterworth_SOS-darkgreen?style=flat-square" />
         <img src="https://img.shields.io/badge/Standard-IEEE_802.11bf-8B0000?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/Mustafa-Yagci/unipa-bioamp-pro">unipa-bioamp-pro</a></h3>
+      <p><b>Precision Biomedical Analog Front-End &amp; Solid Ground Shield (KiCad 8)</b> <i>(Oct 2026)</i></p>
+      <p>Custom biomedical biopotential acquisition board (ECG/EMG/EEG) engineered from first principles:</p>
+      <ul>
+        <li><b>CMRR >100 dB:</b> Precision INA128 instrumentation stage with matched resistor networks.</li>
+        <li><b>Active Noise Suppression:</b> Driven Right Leg (DRL) circuit suppressing 50/60 Hz common-mode mains hum.</li>
+        <li><b>Signal Chain:</b> 4-stage active bandpass &amp; twin-T notch filter with complete Gerbers and assembly BOM.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/KiCad-8.0-blueviolet?style=flat-square" />
+        <img src="https://img.shields.io/badge/CMRR->100_dB-darkgreen?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio">engineering-academic-portfolio</a></h3>
+      <p><b>Master's (M.Sc. @ UniPa, Ongoing) &amp; Undergraduate (B.Sc. ESOGÜ) Practicum Archive</b> <i>(2021–2026)</i></p>
+      <p>Complete historical archive of <b>94 files (~50 MB)</b> across 6 years of laboratory research, industrial automation, and simulation models:</p>
+      <ul>
+        <li><b>UniPa M.Sc. Research (Ongoing):</b> 65p Industrial SMPS PSIM study (Buck/Boost CCM/DCM), 65p Virtual DAQ &amp; 16-bit SAR ADC dynamic testing suite (49 custom LabVIEW VIs).</li>
+        <li><b>ESOGÜ Undergraduate Practicum:</b> Verilog Mealy FSM, MATLAB Root-Locus/PID, Siemens TIA Portal V17 PLC, Thyristor Drives, RIE/SiO₂ microfabrication.</li>
+        <li><b>Open Hardware &amp; Docs:</b> 100% reproducible laboratory reports, PSIM/LTspice circuits, and measurement scripts.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
+        <img src="https://img.shields.io/badge/Files-94_Artifacts-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/M.Sc.-UniPa-8B0000?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3>⚡ <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/tree/main/lisans/Bitirme_Tezi">High-Power BLDC Motor Driver</a></h3>
+      <p><b>🎓 B.Sc. Capstone Graduation Thesis &amp; EV Propulsion Inverter</b> <i>(2023–2025)</i></p>
+      <p>Industrial <b>84V / 40A</b> 3-phase sensored BLDC motor controller engineered for EV propulsion:</p>
+      <ul>
+        <li><b>Power Stage &amp; Hardware:</b> 6x IRFB4110 MOSFET bridge ($V_{DS}=100\text{V}, I_D=180\text{A}, R_{DS(on)}=4.5\text{ m}\Omega$), high-current DC bus bar &amp; RC snubber damping.</li>
+        <li><b>Firmware &amp; Commutation:</b> STM32F103 (72 MHz ARM Cortex-M3), 120° Hall sensors with Schmitt trigger filtering, Independent Unipolar PWM, SysTick soft-start ramp.</li>
+        <li><b>🏆 Honors:</b> 🥉 3rd Place Acceleration Challenge &amp; 🏅 9th Place International Efficiency Challenge at TEKNOFEST 2023 with Mavera EV.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/blob/main/lisans/Bitirme_Tezi/BLDC_Motor_Driver_Graduation_Thesis_Report.pdf"><img src="https://img.shields.io/badge/Thesis_Report-56_Pages-blue?style=flat-square&logo=adobeacrobatreader" /></a>
+        <a href="https://github.com/Mustafa-Yagci/engineering-academic-portfolio/blob/main/lisans/Bitirme_Tezi/BLDC_Motor_Driver_Graduation_Project_Presentation.pdf"><img src="https://img.shields.io/badge/Defense_Deck-25_Slides-orange?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/TEKNOFEST-3rd_&_9th_Place-gold?style=flat-square" />
       </p>
     </td>
   </tr>
