@@ -2,13 +2,12 @@
 
 <div align="center">
 
-![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,14,27,45&height=220&section=header&text=Mustafa%20Yağcı&fontSize=52&fontColor=ffffff&animation=fadeIn&subtext=Electronic%20%26%20Systems%20Engineer%20%7C%20Mixed-Signal%20Silicon%20%E2%80%A2%20FPGA%20RTL%20%E2%80%A2%20Quantitative%20Systems&subfontSize=18&subfontColor=d8ecf8)
+![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,14,27,45&height=220&section=header&text=Mustafa%20Yağcı&fontSize=52&fontColor=ffffff&animation=fadeIn&subtext=Electronic%20%26%20Systems%20Engineer%20%7C%20Mixed-Signal%20Silicon%20%E2%80%A2%20Power%20Electronics%20%E2%80%A2%20RF%20%26%20THz%20EM&subfontSize=18&subfontColor=d8ecf8)
 
 [![M.Sc. Student UniPa](https://img.shields.io/badge/M.Sc._Student-UniPa_%7C_Nov_2025--Present_(Ongoing)-8B0000?style=for-the-badge&logo=googlescholar&logoColor=white)](https://www.unipa.it)
 [![B.Sc. Graduate ESOGU](https://img.shields.io/badge/B.Sc._Graduate-ESOGÜ_%7C_Apr_2025-003366?style=for-the-badge&logo=academia&logoColor=white)](https://ogu.edu.tr)
 [![TEKNOFEST 2023 Awards](https://img.shields.io/badge/TEKNOFEST_2023-3rd_&_9th_Place-FFD700?style=for-the-badge&logo=target&logoColor=black)](https://github.com/Mustafa-Yagci/engineering-academic-portfolio)
 [![Technical Reviewer](https://img.shields.io/badge/Book_Reviewer-FPGA_%26_Digital_Design_(Active)-2e7d32?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Mustafa-Yagci)
-[![Quant Track](https://img.shields.io/badge/Live_Quant_AUM-%E2%82%AC537K+_Peak-b8860b?style=for-the-badge&logo=tradingview&logoColor=white)](https://github.com/Mustafa-Yagci)
 
 <br/>
 
@@ -17,26 +16,27 @@
 [![Location](https://img.shields.io/badge/Location-Italy-555555?style=flat-square&logo=google-maps&logoColor=white)](https://maps.google.com)
 [![GitHub Portfolio](https://img.shields.io/badge/Academic_Portfolio-94_Files_%7C_50_MB-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/Mustafa-Yagci/engineering-academic-portfolio)
 [![WiFi Radar](https://img.shields.io/badge/WiFi_Radar-Real--Time_RF_Sensing-00B4D8?style=flat-square&logo=radar&logoColor=white)](https://github.com/Mustafa-Yagci/wifi-sensing-radar)
+[![THz EM](https://img.shields.io/badge/THz_Nanoantennas-RCWA_%26_3D_FDTD-6f42c1?style=flat-square)](https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii)
 
 </div>
 
 ---
 
-## ⚡ Architectural Thesis: Dual-Track Engineering
+## ⚡ Engineering Focus: Hardware, Power & Computational EM
 
-> *"Bridging the Nanosecond Gap: From High-Precision Silicon & Power Hardware to Low-Latency Quantitative Execution."*
+> *"From Physical Schematics and Electromagnetic Field Solvers to Deterministic Embedded Hardware."*
 
-My engineering background converges at the intersection of **hardware silicon & embedded power systems** and **high-throughput quantitative execution architectures**, delivering end-to-end solutions from physical schematics to algorithmic software:
+My engineering background spans **mixed-signal PCB & power electronics**, **digital FPGA/embedded systems**, and **RF sensing & computational electromagnetics**, delivering end-to-end solutions from physical simulation to verified hardware:
 
 1. **Hardware Engineering, Mixed-Signal Silicon & Power Systems:**
    - **Precision Analog Front-End (AFE) Design:** Low-noise biopotential acquisition stages with CMRR >100 dB, laser-trimmed instrumentation amplifiers, and active Driven Right Leg (DRL) noise suppression.
    - **High-Power Motor Drives & Power Electronics:** High-voltage, high-current 3-Phase BLDC motor drive inverters (**84V / 40A, TEKNOFEST 2023 3rd & 9th Place**), closed-loop Switch-Mode Power Supplies (**SMPS Buck/Boost**), and state-space analog PI compensators.
-   - **Digital FPGA RTL Design & Automated DAQ:** Synthesizable streaming architectures (**SystemVerilog / Verilog on Xilinx Vivado**) with AXI4-Stream bus flow control, paired with automated virtual instrumentation suites (**LabVIEW / 16-bit SAR ADC** dynamic characterization).
+   - **Digital FPGA RTL Design & Automated DAQ:** Synthesizable streaming architectures (**SystemVerilog / Verilog / VHDL on Xilinx Vivado**) with AXI4-Stream bus flow control, paired with automated virtual instrumentation suites (**LabVIEW / 16-bit SAR ADC** dynamic characterization).
 
-2. **Quantitative Systems, Microstructure & Low-Latency Software:**
-   - **Market Microstructure & Order Flow Analysis:** Modeling tick-level Order Flow Imbalance (OFI), Level-2 limit order book liquidity dynamics, and information-driven volume/dollar bar sampling pipelines.
-   - **Convex Portfolio Risk Optimization:** Deploying machine-learning tree clustering algorithms (**Hierarchical Risk Parity - HRP**), Conditional Drawdown-at-Risk (**CDaR**), and Extreme Value Theory (**EVT / VaR / Expected Shortfall**) tail-risk shields.
-   - **High-Performance Deterministic Execution:** Building low-latency, thread-safe financial execution pipelines and dynamic state tracking engines utilizing **Modern C++ (C++17/20)** and vectorized scientific **Python (NumPy, Polars, SciPy)**.
+2. **RF Sensing, DSP & Computational Electromagnetics:**
+   - **Passive Wi-Fi & CSI RF Sensing:** Exploiting commodity Wi-Fi physical-layer RSSI and 52-subcarrier ESP32 CSI perturbations via Fresnel zone modeling, Dual-Rate EMA baseline calibration, Hampel outlier filtering, and Butterworth SOS bandpass DSP.
+   - **THz Plasmonic Nanoantennas & Mask Synthesis:** Cross-solver computational electromagnetics combining **`torcwa` RCWA** and **`openEMS` 3D FDTD** with parametric Shapely verification and clean-room **EBL GDSII** mask generation (`gdstk`).
+   - **Real-Time Embedded & Telemetry Systems:** Deterministic firmware in **C / C++ (STM32, ESP32)** alongside real-time **Python (FastAPI, NumPy, SciPy)** and **React / Three.js** visualization pipelines.
 
 ```
                            ┌───────────────────────────────────────────────┐
@@ -46,14 +46,14 @@ My engineering background converges at the intersection of **hardware silicon & 
              ┌─────────────────────────────────────┴─────────────────────────────────────┐
              ▼                                                                           ▼
 ┌─────────────────────────────────────────┐                         ┌─────────────────────────────────────────┐
-│     HARDWARE, SILICON & POWER SYSTEMS   │                         │  QUANTITATIVE & LOW-LATENCY SYSTEMS     │
+│     HARDWARE, SILICON & POWER SYSTEMS   │                         │   RF / DSP & COMPUTATIONAL EM SYSTEMS   │
 ├─────────────────────────────────────────┤                         ├─────────────────────────────────────────┤
-│ • High-Power BLDC Inverters (84V / 40A) │                         │ • Market Microstructure & Order Flow    │
-│ • Mixed-Signal PCB & Low-Noise AFE      │                         │ • Dollar/Volume Sampling & Trade Bars   │
-│ • Instrumentation Stages (CMRR >100 dB) │                         │ • Convex Portfolio Optimization (HRP)   │
-│ • FPGA RTL Synthesis (Vivado / AXI4)    │                         │ • Extreme Value Theory (EVT & VaR)      │
-│ • Switch-Mode Power (Buck/Boost / PSIM) │                         │ • High-Throughput Modern C++20 & Python │
-│ • Automated Virtual DAQ & ADC Testing   │                         │ • Low-Latency Execution Architecture    │
+│ • High-Power BLDC Inverters (84V / 40A) │                         │ • Passive Wi-Fi & 52-Subcarrier CSI     │
+│ • Mixed-Signal PCB & Low-Noise AFE      │                         │ • Hampel & Butterworth SOS DSP          │
+│ • Instrumentation Stages (CMRR >100 dB) │                         │ • THz Nanoantenna EM (torcwa RCWA)      │
+│ • FPGA RTL Synthesis (Vivado / AXI4)    │                         │ • 3D FDTD & EBL GDSII (openEMS / gdstk) │
+│ • Switch-Mode Power (Buck/Boost / PSIM) │                         │ • STM32 / ESP32 Firmware (C / C++)        │
+│ • Automated Virtual DAQ & ADC Testing   │                         │ • Real-Time Telemetry & Instrumentation │
 └─────────────────────────────────────────┘                         └─────────────────────────────────────────┘
 ```
 
@@ -111,17 +111,17 @@ My engineering background converges at the intersection of **hardware silicon & 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Mustafa-Yagci/microstructure-dollar-bars-engine">microstructure-dollar-bars-engine</a></h3>
-      <p><b>Tick-Level Flow Imbalance & Rolling Kalman Filter</b></p>
-      <p>Ultra-low-latency financial time series processor and market state estimation engine:</p>
+      <h3>🔬 <a href="https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii">thz-vfork-em-gdsii</a></h3>
+      <p><b>THz Perforated V-Fork Nanoantennas: Computational EM &amp; GDSII Pipeline</b></p>
+      <p>Cross-solver terahertz plasmonic nanoantenna modeling and EBL mask synthesis developed at UniPa:</p>
       <ul>
-        <li><b>De Prado Dollar Bars:</b> Sub-sampling tick streams by dollar volume to restore Gaussianity.</li>
-        <li><b>Order Flow Imbalance (OFI):</b> Level-2 book delta tracking for short-term liquidity sweeps.</li>
-        <li><b>Rolling Kalman Filter:</b> Dynamic hedge ratio and mean-reverting cointegration tracking.</li>
+        <li><b>Parametric EBL GDSII (<code>gdstk</code>):</b> C-folded 3-hole V-fork cell (<code>P = 44.0 µm</code>, <code>g = 80 nm</code> nanogap, <code>200 nm</code> Au on quartz), <code>68 × 68 = 4,624</code> array over <code>2992 × 2992 µm</code>.</li>
+        <li><b>RCWA &amp; 3D FDTD Verification:</b> Periodic <code>torcwa</code> sweep (<code>1.12 THz</code> dip, <code>Δf = -20 GHz</code>) and isolated <code>openEMS</code> 3D FDTD (<code>444.4 GHz/RIU</code>, <code>Dmax = 6.02 dBi</code>).</li>
+        <li><b>Optical Impedance Extraction:</b> Broadband <code>1–7 THz</code> <code>Z11</code>/<code>Z_in</code> and published UniPa hole-V-fork reference benchmarks.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Core-C++20_/_Python-00599C?style=flat-square" />
-        <img src="https://img.shields.io/badge/Latency-Sub--Millisecond-brightgreen?style=flat-square" />
+        <img src="https://img.shields.io/badge/Solvers-torcwa_RCWA_/_openEMS_FDTD-6f42c1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Mask-EBL_GDSII_(gdstk)-blue?style=flat-square" />
         <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
       </p>
     </td>
@@ -194,14 +194,14 @@ My engineering background converges at the intersection of **hardware silicon & 
       </td>
     </tr>
     <tr>
-      <td><b>Quantitative & Scientific</b></td>
+      <td><b>Computational EM &amp; Numerical</b></td>
       <td>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/openEMS-3D_FDTD-6f42c1?style=flat-square" />
+        <img src="https://img.shields.io/badge/torcwa-RCWA_Electromagnetics-563d7c?style=flat-square" />
+        <img src="https://img.shields.io/badge/gdstk-EBL_GDSII_Layout-00599C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Shapely-Planar_Geometry-2e7d32?style=flat-square" />
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
         <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />
-        <img src="https://img.shields.io/badge/CVXPY-111111?style=flat-square" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-        <img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -234,7 +234,7 @@ My engineering background converges at the intersection of **hardware silicon & 
 ## 📈 Activity & GitHub Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mustafa-Yagci&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mustafa-Yagci&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafa-Yagci&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 </div>
 
