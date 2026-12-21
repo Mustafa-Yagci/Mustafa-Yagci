@@ -14,7 +14,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa_Yağcı-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/-mustafa-yagci)
 [![Email](https://img.shields.io/badge/Email-mrmustafayagci%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mrmustafayagci@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Italy-555555?style=flat-square&logo=google-maps&logoColor=white)](https://maps.google.com)
-[![THz EM](https://img.shields.io/badge/THz_Nanoantennas-RCWA_%26_3D_FDTD-6f42c1?style=flat-square)](https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii)
+[![SCG Audit](https://img.shields.io/badge/SCG_Diagnostic_Boundary-225_Subjects_%7C_IEEE_PDF-b91c1c?style=flat-square)](https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit)
+[![SCG Tracking](https://img.shields.io/badge/SCG_Beat_Tracking-Viterbi_DP_%26_SQI_v3-15803d?style=flat-square)](https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking)
+[![THz EM](https://img.shields.io/badge/THz_Biosensors-3D_FDTD_%26_RCWA-6f42c1?style=flat-square)](https://github.com/Mustafa-Yagci/thz-plasmonic-biosensor-validation)
 [![WiFi Radar](https://img.shields.io/badge/WiFi_Radar-Real--Time_RF_Sensing-00B4D8?style=flat-square&logo=radar&logoColor=white)](https://github.com/Mustafa-Yagci/wifi-sensing-radar)
 [![BioAmp Pro](https://img.shields.io/badge/BioAmp_Pro-KiCad_8_AFE-2e7d32?style=flat-square)](https://github.com/Mustafa-Yagci/unipa-bioamp-pro)
 [![GitHub Portfolio](https://img.shields.io/badge/Academic_Portfolio-94_Files_%7C_50_MB-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/Mustafa-Yagci/engineering-academic-portfolio)
@@ -29,8 +31,9 @@
 
 My engineering background spans **RF sensing & computational electromagnetics**, **mixed-signal PCB & power electronics**, and **digital FPGA/embedded systems**, ordered below from my newest work to foundational hardware projects:
 
-1. **RF Sensing, DSP & Computational Electromagnetics (Current / 2026):**
-   - **THz Plasmonic Nanoantennas & Mask Synthesis:** Currently exploring cross-solver computational electromagnetics combining **`torcwa` RCWA** and **`openEMS` 3D FDTD** with parametric Shapely verification and clean-room **EBL GDSII** mask generation (`gdstk`).
+1. **Biomedical DSP, RF Sensing & Computational Electromagnetics (Current / 2026):**
+   - **ECG-Free Mechanocardiography (SCG / GCG):** Signal-processing and zero-leakage clinical audit pipelines combining **Viterbi dynamic programming**, **multi-cue SQI v3 gating**, and **6-axis kinocardiography** validated across 4 open-access cohorts (225 subjects, 307 recordings).
+   - **THz Plasmonic Biosensors & Mask Synthesis:** Cross-solver computational electromagnetics combining **`openEMS` 3D FDTD** and **`torcwa` Drude RCWA** with substrate optimization (`6.25×` Quartz gain), `30 kV` EBL tolerances, `6.8 ps` Fabry–Pérot time-gating, and cleanroom **GDSII** layout (`gdstk`).
    - **Passive Wi-Fi & CSI RF Sensing:** Exploiting commodity Wi-Fi physical-layer RSSI and 52-subcarrier ESP32 CSI perturbations via Fresnel zone modeling, Dual-Rate EMA baseline calibration, Hampel outlier filtering, and Butterworth SOS bandpass DSP.
    - **Real-Time Embedded & Telemetry Systems:** Deterministic firmware in **C / C++ (STM32, ESP32)** alongside real-time **Python (FastAPI, NumPy, SciPy)** and **React / Three.js** visualization pipelines.
 
@@ -49,9 +52,9 @@ My engineering background spans **RF sensing & computational electromagnetics**,
 ┌─────────────────────────────────────────┐                         ┌─────────────────────────────────────────┐
 │   RF / DSP & COMPUTATIONAL EM SYSTEMS   │                         │     HARDWARE, SILICON & POWER SYSTEMS   │
 ├─────────────────────────────────────────┤                         ├─────────────────────────────────────────┤
-│ • THz Nanoantenna EM (torcwa RCWA)      │                         │ • Mixed-Signal PCB & Low-Noise AFE      │
-│ • 3D FDTD & EBL GDSII (openEMS / gdstk) │                         │ • Instrumentation Stages (CMRR >100 dB) │
-│ • Passive Wi-Fi & 52-Subcarrier CSI     │                         │ • Automated Virtual DAQ & ADC Testing   │
+│ • Biomedical SCG/GCG DSP & Viterbi DP   │                         │ • Mixed-Signal PCB & Low-Noise AFE      │
+│ • THz Biosensors (openEMS FDTD / RCWA)  │                         │ • Instrumentation Stages (CMRR >100 dB) │
+│ • EBL GDSII & Time-Gating (gdstk)       │                         │ • Automated Virtual DAQ & ADC Testing   │
 │ • Hampel & Butterworth SOS DSP          │                         │ • Switch-Mode Power (Buck/Boost / PSIM) │
 │ • STM32 / ESP32 Firmware (C / C++)        │                         │ • FPGA RTL Synthesis (Vivado / AXI4)    │
 │ • Real-Time Telemetry & Instrumentation │                         │ • High-Power BLDC Inverters (84V / 40A) │
@@ -65,17 +68,49 @@ My engineering background spans **RF sensing & computational electromagnetics**,
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔬 <a href="https://github.com/Mustafa-Yagci/thz-vfork-em-gdsii">thz-vfork-em-gdsii</a></h3>
-      <p><b>THz Perforated V-Fork Nanoantennas: Computational EM &amp; GDSII Pipeline</b> <i>(Nov 2026)</i></p>
-      <p>Cross-solver terahertz plasmonic nanoantenna modeling and EBL mask synthesis developed at UniPa:</p>
+      <h3>🫀 <a href="https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit">scg-vhd-bias-and-safety-audit</a></h3>
+      <p><b>ECG-Free Chest Mechanocardiography: 4-Cohort (225-Subject) Diagnostic Boundary</b> <i>(Dec 2026)</i></p>
+      <p>Zero-leakage clinical audit defining which heart diseases a chest accelerometer + gyroscope can truly detect without ECG:</p>
       <ul>
-        <li><b>Parametric EBL GDSII (<code>gdstk</code>):</b> C-folded 3-hole V-fork cell (<code>P = 44.0 µm</code>, <code>g = 80 nm</code> nanogap, <code>200 nm</code> Au on quartz), <code>68 × 68 = 4,624</code> array over <code>2992 × 2992 µm</code>.</li>
-        <li><b>RCWA &amp; 3D FDTD Verification:</b> Periodic <code>torcwa</code> sweep (<code>1.12 THz</code> dip, <code>Δf = -20 GHz</code>) and isolated <code>openEMS</code> 3D FDTD (<code>444.4 GHz/RIU</code>, <code>Dmax = 6.02 dBi</code>).</li>
-        <li><b>Optical Impedance Extraction:</b> Broadband <code>1–7 THz</code> <code>Z11</code>/<code>Z_in</code> and published UniPa hole-V-fork reference benchmarks.</li>
+        <li><b>4 Independent Cohorts (307 Recordings):</b> <code>CEBSDB</code>, <code>VHD-100</code> (axis/fs audited), <code>SCG-RHC</code> (heart failure catheterization), and <code>SensSmartTech</code> (142 bpm exercise tachycardia).</li>
+        <li><b>Validated Targets:</b> Beat/HRV timing (<code>96.5–100% F1</code>) and active Arrhythmia / AFib screening (<code>0.961</code> single-hospital AUC, <code>0.770</code> zero-shot external hospital, <code>0.0%</code> FPR at 142 bpm tachycardia).</li>
+        <li><b>Honest Boundary &amp; Roadmap:</b> Exposes beat-leakage &amp; hospital-confounding inflation in valve/pressure models and outlines a 4-step calibration &amp; PCG fusion roadmap.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Solvers-torcwa_RCWA_/_openEMS_FDTD-6f42c1?style=flat-square" />
-        <img src="https://img.shields.io/badge/Mask-EBL_GDSII_(gdstk)-blue?style=flat-square" />
+        <a href="https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/IEEE_Paper-8_Pages_(v1.0.0)-b91c1c?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/Cohorts-4_(225_Subjects)-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💓 <a href="https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking">ecg-free-scg-heartbeat-tracking</a></h3>
+      <p><b>ECG-Free SCG Heartbeat Tracking, Duration-Matched HRV &amp; Multi-Cue SQI v3</b> <i>(Dec 2026)</i></p>
+      <p>Plain-math, 100% ECG-free SCG-to-RR signal-processing pipeline audited across all 60 CEBSDB records and 20 walking tests:</p>
+      <ul>
+        <li><b>Sub-Sample Parabolic + Viterbi DP:</b> Eliminates greedy S1/S2 ping-pong jumps, achieving <code>99.17% F1</code>, <code>2.27 ms</code> median RR MAE, <code>r = 0.998</code>, and <code>-0.03 ms</code> bias across 9,305 RR pairs.</li>
+        <li><b>Duration-Matched 60 s HRV:</b> Closely matches Lead-I ECG across SDNN (<code>r = 0.984</code>, <code>1.8%</code>), RMSSD (<code>r = 0.929</code>, <code>4.1%</code>), and LF/HF (<code>r = 0.970</code>, <code>4.5%</code>).</li>
+        <li><b>Leak-Free 5-Check SQI v3 Gate:</b> Cuts <code>0 dB</code> walking error from <code>26.9 → 2.9 ms</code> (<code>98.3% F1</code>) while rejecting <code>98.3%</code> of ruined <code>-5 dB</code> windows.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/IEEE_Paper-6_Pages_(v1.0.0)-15803d?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/DSP-Viterbi_DP_/_SQI_v3-darkgreen?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔬 <a href="https://github.com/Mustafa-Yagci/thz-plasmonic-biosensor-validation">thz-plasmonic-biosensor-validation</a></h3>
+      <p><b>THz Plasmonic V-Fork Biosensors: Full-Wave Validation, Improvements &amp; GDSII</b> <i>(Nov–Dec 2026)</i></p>
+      <p>Independent 3D FDTD (<code>openEMS</code>) and Drude RCWA (<code>torcwa</code>) audit plus cleanroom EBL GDSII synthesis at UniPa:</p>
+      <ul>
+        <li><b>SIE 2025 Validation:</b> Confirms <code>1.560 THz</code> resonance (<code>Q ≈ 14.0</code>, <code>-19.83 dB</code>, <code>5.94 dBi</code>) and <code>54.5%</code> (<code>-30 GHz</code>) shift capture under a realistic <code>200 nm</code> protein biofilm.</li>
+        <li><b>Substrate &amp; Cleanroom Guardrails:</b> Proves <code>6.25×</code> Fused Quartz sensitivity gain (<code>80 → 500 GHz/RIU</code>), negligible <code>5 nm Cr</code> loss (<code>-0.8 GHz</code>), <code>30 kV</code> EBL corner-rounding drift, and <code>6.8 ps</code> Fabry–Pérot time-gating.</li>
+        <li><b>Solver Audit &amp; GDSII Mask:</b> Exposes a <code>1.12 THz</code> <code>torcwa</code> gap-bridging artifact via portless TEM FDTD and provides a <code>4,624</code>-element PoliFAB <code>gdstk</code> mask.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Mustafa-Yagci/thz-plasmonic-biosensor-validation/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/IEEE_Paper-4_Pages_(v1.0.0)-6f42c1?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/Solvers-openEMS_3D_FDTD_/_torcwa-blue?style=flat-square" />
         <img src="https://img.shields.io/badge/Status-Public_Live-success?style=flat-square" />
       </p>
     </td>
@@ -160,7 +195,18 @@ My engineering background spans **RF sensing & computational electromagnetics**,
   </thead>
   <tbody>
     <tr>
-      <td><b>DSP & RF Sensing</b></td>
+      <td><b>Biomedical DSP &amp; ML</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/SCG_%2F_GCG_%2F_KCG-Mechanocardiography-b91c1c?style=flat-square" />
+        <img src="https://img.shields.io/badge/Viterbi_DP-Beat_Tracking-15803d?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hilbert_Envelope_%26_NCC-0077B6?style=flat-square" />
+        <img src="https://img.shields.io/badge/HRV_Analysis-SDNN_%2F_RMSSD_%2F_LF--HF-6f42c1?style=flat-square" />
+        <img src="https://img.shields.io/badge/scikit--learn-Nested_CV_%26_Audit-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+        <img src="https://img.shields.io/badge/PhysioNet_%2F_WFDB-005571?style=flat-square" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>DSP &amp; RF Sensing</b></td>
       <td>
         <img src="https://img.shields.io/badge/Wi--Fi_Sensing-CSI_%26_RSSI-00B4D8?style=flat-square" />
         <img src="https://img.shields.io/badge/Fresnel_Zone_Modeling-0077B6?style=flat-square" />
