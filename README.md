@@ -13,6 +13,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa_Yağcı-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/-mustafa-yagci)
 [![Email](https://img.shields.io/badge/Email-mrmustafayagci%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mrmustafayagci@gmail.com)
+[![Website](https://img.shields.io/badge/Website-mustafa--yagci.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://mustafa-yagci.github.io)
+[![Medium](https://img.shields.io/badge/Medium-%40mrmustafayagci-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mrmustafayagci)
 [![Location](https://img.shields.io/badge/Location-Italy-555555?style=flat-square&logo=google-maps&logoColor=white)](https://maps.google.com)
 [![SCG Audit](https://img.shields.io/badge/SCG_Diagnostic_Boundary-225_Subjects_%7C_IEEE_PDF-b91c1c?style=flat-square)](https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit)
 [![SCG Tracking](https://img.shields.io/badge/SCG_Beat_Tracking-Viterbi_DP_%26_SQI_v3-15803d?style=flat-square)](https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking)
