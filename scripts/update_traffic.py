@@ -151,7 +151,7 @@ def render_svg(dates, cum_views, repo_count, since_day, updated_day):
     callout_x = min(last_x - 8, W - pad_r - 6)
     callout_y = max(last_y - 14, pad_t + 14)
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Cumulative Total GitHub Repository Views: {total_views:,}">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Total Repository Views: {total_views:,}">
   <defs>
     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.34"/>
@@ -171,7 +171,7 @@ def render_svg(dates, cum_views, repo_count, since_day, updated_day):
 
   <!-- Header -->
   <text x="28" y="34" font-size="16" font-weight="700" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    Total Repository Views (All-Time Cumulative)
+    Total Repository Views
   </text>
   <text x="28" y="55" font-size="12" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
     Tracking {repo_count} public repositories since {since_day} · Auto-updated daily (last sync: {updated_day})
@@ -282,7 +282,7 @@ def main():
         "## 📈 Total Repository Views",
         "",
         '<div align="center">',
-        '  <img src="./assets/total_views.svg" alt="Total Repository Views (All-Time Cumulative)" width="100%" />',
+        '  <img src="./assets/total_views.svg" alt="Total Repository Views" width="100%" />',
         "</div>",
         END_MARKER,
     ])

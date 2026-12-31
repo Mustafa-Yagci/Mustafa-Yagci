@@ -292,7 +292,7 @@ My engineering background spans **RF sensing & computational electromagnetics**,
 ## 📈 Total Repository Views
 
 <div align="center">
-  <img src="./assets/total_views.svg" alt="Total Repository Views (All-Time Cumulative)" width="100%" />
+  <img src="./assets/total_views.svg" alt="Total Repository Views" width="100%" />
 </div>
 <!-- TRAFFIC:END -->
 
