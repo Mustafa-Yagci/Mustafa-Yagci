@@ -288,34 +288,38 @@ My engineering background spans **RF sensing & computational electromagnetics**,
 
 ---
 
-## 📊 Repository Traffic (Rolling 14-Day GitHub API Snapshot)
+<!-- TRAFFIC:START -->
+## 📊 Repository Traffic (Auto-Updated Daily)
 
 <div align="center">
 
 ![Public Repos](https://img.shields.io/badge/Public_Repos-9-0F172A?style=flat-square&logo=github&logoColor=white)
 ![14-Day Views](https://img.shields.io/badge/14--Day_Views-207_(30_Unique)-0D9488?style=flat-square)
 ![14-Day Clones](https://img.shields.io/badge/14--Day_Clones-918_(519_Unique)-1B2A4A?style=flat-square)
-![Snapshot Date](https://img.shields.io/badge/Updated-2026--12--31-475569?style=flat-square)
+![Cumulative Views](https://img.shields.io/badge/Total_Views_Since_2026--12--17-207-D97706?style=flat-square)
+![Cumulative Clones](https://img.shields.io/badge/Total_Clones_Since_2026--12--17-918-6F42C1?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--31-475569?style=flat-square)
 
 </div>
 
 <details>
-<summary><b>View per-repository 14-day breakdown (9 public repos)</b></summary>
+<summary><b>View per-repository breakdown (9 public repos | rolling 14d &amp; cumulative since 2026-12-17)</b></summary>
 
-| Repository | Views (14d) | Unique Visitors | Clones (14d) | Unique Cloners |
-| :--- | :---: | :---: | :---: | :---: |
-| [scg-vhd-bias-and-safety-audit](https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit) | 56 | 4 | 212 | 71 |
-| [ecg-free-scg-heartbeat-tracking](https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking) | 42 | 3 | 114 | 59 |
-| [Mustafa-Yagci.github.io](https://github.com/Mustafa-Yagci/Mustafa-Yagci.github.io) | 28 | 3 | 75 | 41 |
-| [thz-plasmonic-biosensor-validation](https://github.com/Mustafa-Yagci/thz-plasmonic-biosensor-validation) | 22 | 1 | 79 | 51 |
-| [unipa-bioamp-pro](https://github.com/Mustafa-Yagci/unipa-bioamp-pro) | 20 | 8 | 156 | 92 |
-| [Mustafa-Yagci](https://github.com/Mustafa-Yagci/Mustafa-Yagci) | 19 | 4 | 116 | 83 |
-| [engineering-academic-portfolio](https://github.com/Mustafa-Yagci/engineering-academic-portfolio) | 7 | 5 | 71 | 62 |
-| [medium-notes](https://github.com/Mustafa-Yagci/medium-notes) | 7 | 1 | 60 | 33 |
-| [wifi-sensing-radar](https://github.com/Mustafa-Yagci/wifi-sensing-radar) | 6 | 1 | 35 | 27 |
-| **Total (9 Public Repos)** | **207** | **30** | **918** | **519** |
+| Repository | Views (14d) | Unique Visitors (14d) | Clones (14d) | Total Views | Total Clones |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| [scg-vhd-bias-and-safety-audit](https://github.com/Mustafa-Yagci/scg-vhd-bias-and-safety-audit) | 56 | 4 | 212 | 56 | 212 |
+| [ecg-free-scg-heartbeat-tracking](https://github.com/Mustafa-Yagci/ecg-free-scg-heartbeat-tracking) | 42 | 3 | 114 | 42 | 114 |
+| [Mustafa-Yagci.github.io](https://github.com/Mustafa-Yagci/Mustafa-Yagci.github.io) | 28 | 3 | 75 | 28 | 75 |
+| [thz-plasmonic-biosensor-validation](https://github.com/Mustafa-Yagci/thz-plasmonic-biosensor-validation) | 22 | 1 | 79 | 22 | 79 |
+| [unipa-bioamp-pro](https://github.com/Mustafa-Yagci/unipa-bioamp-pro) | 20 | 8 | 156 | 20 | 156 |
+| [Mustafa-Yagci](https://github.com/Mustafa-Yagci/Mustafa-Yagci) | 19 | 4 | 116 | 19 | 116 |
+| [engineering-academic-portfolio](https://github.com/Mustafa-Yagci/engineering-academic-portfolio) | 7 | 5 | 71 | 7 | 71 |
+| [medium-notes](https://github.com/Mustafa-Yagci/medium-notes) | 7 | 1 | 60 | 7 | 60 |
+| [wifi-sensing-radar](https://github.com/Mustafa-Yagci/wifi-sensing-radar) | 6 | 1 | 35 | 6 | 35 |
+| **Total (9 Public Repos)** | **207** | **30** | **918** | **207** | **918** |
 
 </details>
+<!-- TRAFFIC:END -->
 
 <br/>
 
